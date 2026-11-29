@@ -6,7 +6,10 @@
     <description>Auto-update feed for ExamInsight on macOS (Apple Silicon)</description>
     <language>vi</language>
 
-  <item><title>Version 1.1.7</title><pubDate>Sat, 14 Nov 2026 13:20:02 +0700</pubDate><sparkle:version>1.1.7</sparkle:version><description><![CDATA[
+  <item><title>Version 1.1.8</title><pubDate>Sun, 29 Nov 2026 10:27:05 +0700</pubDate><sparkle:version>1.1.8</sparkle:version><description><![CDATA[
+        <h3>Version 1.1.8</h3>
+        <p>Đọc được file kết quả phiếu rọc phách của ExamScan (cột Số phách). • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
+      ]]></description><enclosure url="https://github.com/viettien117/ExamInsight_macOS_updates/releases/download/v1.1.8/ExamInsight-1.1.8-osx-arm64.zip" length="51996077" type="application/octet-stream" sparkle:version="1.1.8" sparkle:os="macos" sparkle:edSignature="VRQuY8Gucj/PJUMbm5Sao+NZlZ4Ks0WN4acIlNKl4Z2mi158qB6Xu4MuIFrKhxM/fNKFC91AiMFPliX147s+CA==" /></item><item><title>Version 1.1.7</title><pubDate>Sat, 14 Nov 2026 13:20:02 +0700</pubDate><sparkle:version>1.1.7</sparkle:version><description><![CDATA[
         <h3>Version 1.1.7</h3>
         <p>Nâng cấp trải nghiệm người dùng.
 
