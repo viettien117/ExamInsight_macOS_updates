@@ -6,7 +6,10 @@
     <description>Auto-update feed for ExamInsight on macOS (Intel)</description>
     <language>vi</language>
 
-  <item><title>Version 1.1.10</title><pubDate>Tue, 15 Dec 2026 14:22:49 +0700</pubDate><sparkle:version>1.1.10</sparkle:version><description><![CDATA[
+  <item><title>Version 1.1.11</title><pubDate>Tue, 15 Dec 2026 15:32:14 +0700</pubDate><sparkle:version>1.1.11</sparkle:version><description><![CDATA[
+        <h3>Version 1.1.11</h3>
+        <p>Bảng phân tích câu hỏi hiện đủ số thứ tự câu. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
+      ]]></description><enclosure url="https://github.com/viettien117/ExamInsight_macOS_updates/releases/download/v1.1.11/ExamInsight-1.1.11-osx-x64.zip" length="54212813" type="application/octet-stream" sparkle:version="1.1.11" sparkle:os="macos" sparkle:edSignature="GdVCP6fcRsqDXpJq0xoCJWkvKfHRzxXId+c0hc+LcmUOcvwYCkLEQe42D/Cit+Uu3u6Kuv0G6LFvMM7EKsRLDA==" /></item><item><title>Version 1.1.10</title><pubDate>Tue, 15 Dec 2026 14:22:49 +0700</pubDate><sparkle:version>1.1.10</sparkle:version><description><![CDATA[
         <h3>Version 1.1.10</h3>
         <p>Kéo ranh giới tiêu đề để đổi độ rộng cột như Excel; bảng kết quả gọn và rõ hơn. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
       ]]></description><enclosure url="https://github.com/viettien117/ExamInsight_macOS_updates/releases/download/v1.1.10/ExamInsight-1.1.10-osx-x64.zip" length="54212645" type="application/octet-stream" sparkle:version="1.1.10" sparkle:os="macos" sparkle:edSignature="pLtD+IYwP2PKWxqkvme4DlbWpznwVUlcUgTBE1TyfCNIP8uR4eVrzAE4sRMtvTMMJIDFokqjtS6HDqFhGcMMBw==" /></item><item><title>Version 1.1.9</title><pubDate>Sun, 13 Dec 2026 15:05:11 +0700</pubDate><sparkle:version>1.1.9</sparkle:version><description><![CDATA[
