@@ -6,7 +6,10 @@
     <description>Auto-update feed for ExamInsight on macOS (Apple Silicon)</description>
     <language>vi</language>
 
-  <item><title>Version 1.1.9</title><pubDate>Sun, 13 Dec 2026 15:05:10 +0700</pubDate><sparkle:version>1.1.9</sparkle:version><description><![CDATA[
+  <item><title>Version 1.1.10</title><pubDate>Tue, 15 Dec 2026 14:22:48 +0700</pubDate><sparkle:version>1.1.10</sparkle:version><description><![CDATA[
+        <h3>Version 1.1.10</h3>
+        <p>Kéo ranh giới tiêu đề để đổi độ rộng cột như Excel; bảng kết quả gọn và rõ hơn. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
+      ]]></description><enclosure url="https://github.com/viettien117/ExamInsight_macOS_updates/releases/download/v1.1.10/ExamInsight-1.1.10-osx-arm64.zip" length="51997269" type="application/octet-stream" sparkle:version="1.1.10" sparkle:os="macos" sparkle:edSignature="46JFsM2ZYY25SndDbVFlqu9kgXi64bFijsShkF89irySdfNjRb/1K5NrP3bZFS3rGUpKiVeuAedq+aDtsW++Dw==" /></item><item><title>Version 1.1.9</title><pubDate>Sun, 13 Dec 2026 15:05:10 +0700</pubDate><sparkle:version>1.1.9</sparkle:version><description><![CDATA[
         <h3>Version 1.1.9</h3>
         <p>Hiện họ tên học sinh khi file kết quả có cột Họ tên; bảng gọn và rõ hơn với bài tới 100 câu. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
       ]]></description><enclosure url="https://github.com/viettien117/ExamInsight_macOS_updates/releases/download/v1.1.9/ExamInsight-1.1.9-osx-arm64.zip" length="51996392" type="application/octet-stream" sparkle:version="1.1.9" sparkle:os="macos" sparkle:edSignature="bh9tl/m/3X4Hn07h4AmeCrOT7zlB6XbuXgimxnshkUJdVXN1cK2USG6X+CYzYVzwdlzKzPuKjJoG0IDlMwq8AA==" /></item><item><title>Version 1.1.8</title><pubDate>Sun, 29 Nov 2026 10:27:05 +0700</pubDate><sparkle:version>1.1.8</sparkle:version><description><![CDATA[
